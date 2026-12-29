@@ -13,7 +13,7 @@ https://www.kaggle.com/datasets/wordsforthewise/lending-club
 
 ## Key Findings
 - 175,974 loans analysed; 19.92% were charged off.
-- Default rate rises from about 8% (grade A) to about 57% (grade G).
+- Default rate rises from about 5.9% (grade A) to about 58.01% (grade G).
 - Debt consolidation is the largest loan purpose by amount.
 - The average interest rate is 12.11%.
 
